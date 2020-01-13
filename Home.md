@@ -5,8 +5,12 @@ It will hold discussion, and decisions about the architecture and classes of the
 This will allow to maintain single data structures between components and implementations:
 
 [[Data Structures]]
+
 [[Planner]]
+
 [[Enactor]]
+
 [[Bookkeeper]]
+
 [[CLI]]
 
