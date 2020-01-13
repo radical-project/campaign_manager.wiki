@@ -8,11 +8,20 @@ The planner is the class that implements the desired scheduling algorithm that w
 
 *num_oper*: A list with the number of operations per workflow. Index i of this list corresponds to the workflow with ID `campaign[i]`.
 
-*resources*: A list of 
+*resources*: A list of resources. Each resource has the following information:
+```
+{ id': A unique identifier for the specific resource
+  'performance': The number of operations the resource can execute in a unit of time.
+  'capabilities': A set of capabilities the resource may offer.
+}
+```
 
 *plan*: A list of planning dictionaries. Each planning dictionary has the following information:
 ```
 {
     'workflow': The workflows ID
+    'resource': The selected resource ID
+    'start_time': The estimated start time of the workflow
+    'end_time': The estimated end time of the workflow
 }
 ```
