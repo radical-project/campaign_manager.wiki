@@ -18,3 +18,5 @@ There are three data structures that are common between all components of the ca
   'capabilities': A set of capabilities the resource may offer.
 }
 ```
+
+**Plan**: A list of tuples. Each tuple contains the following information: (`workflowsID`, `resourceID`, `start time`, `end time`)
