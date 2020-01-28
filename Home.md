@@ -18,10 +18,16 @@ This will allow to maintain single data structures between components and implem
 
 ### Experiment 1
 
-The first experiment measures the scheduling performance for static homogenous resources for campaigns with homogenous workflows and heterogeneous workflows drawn by a uniform and normal distribution.
+The first experiment measures the makespan for campaigns with homogenous  heterogeneous workflows drawn from uniform and normal distribution on static homogenous resources. We want to measure whether the HEFT mapper provides a better mapping compared to a uniformly distributed mapping of workflow on resources.
+
+#### Fixed variables:
+- Number of resources
+- Type and performance of resources
+- Campaign size
+- We compere the performance of scheduling algorithms.
 
 ### Experiment 2
 
-The first experiment measures the scheduling performance for static heterogeneous resources for campaigns with homogenous workflows and heterogeneous workflows drawn by a uniform and normal distribution.
+The first experiment measures the makespan for campaigns with homogenous workflows and heterogeneous workflows drawn by a uniform and a normal distribution on static heterogeneous resources.
 
 Resource heterogeneity is drawn by a uniform distribution with a predefined range.
