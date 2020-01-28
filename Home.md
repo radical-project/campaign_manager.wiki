@@ -14,3 +14,9 @@ This will allow to maintain single data structures between components and implem
 
 [[CLI]]
 
+## Experiments
+
+### Experiment 1
+
+The first experiment measures the scheduling performance for static
+
