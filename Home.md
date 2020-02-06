@@ -32,7 +32,7 @@ I am assuming resources similar to Bridges for this experiment.
 - Type and performance of resources - Resource performance will be set to 1.
 
 #### Measure
-- Performance of scheduling algorithms.
+- Performance the makespan of the campaign.
 
 | Run ID  | Campaign Size |
 |:-------:|:-------------:|
