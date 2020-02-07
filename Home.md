@@ -32,7 +32,7 @@ I am assuming resources similar to Bridges for this experiment.
 - Type and performance of resources - Resource performance will be set to 1.
 
 #### Measure
-- Performance the makespan of the campaign.
+- The makespan of the campaign. The expected time the execution of the campaign will end. I am also assuming that there are no overheads from the campaign manager.
 
 | Run ID  | Campaign Size |
 |:-------:|:-------------:|
