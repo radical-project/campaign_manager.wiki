@@ -13,7 +13,7 @@ There are three data structures that are common between all components of the ca
 
 **Resource**: A resource is a dictionary with following keys:
 ```
-{ id': A unique identifier for the specific resource
+{ 'id': A unique identifier for the specific resource
   'performance': The number of operations the resource can execute in a unit of time.
   'capabilities': A set of capabilities the resource may offer.
   'label': Method to connect to the specific resource and execute.
