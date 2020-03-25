@@ -25,3 +25,10 @@ The planner is the class that implements the desired scheduling algorithm that w
     'end_time': The estimated end time of the workflow
 }
 ```
+
+## Supported Algorithms
+
+- HEFT: [Paper ref](https://ieeexplore.ieee.org/document/993206), [Implementation](https://github.com/radical-project/campaign_manager/blob/devel/src/radical/cm/planner/heft_planner.py#L48)
+- Genetic Algorithm: [Paper ref](https://ieeexplore.ieee.org/abstract/document/1420076), [Implementation]()
+- Random: For each workflow in a campaign, select randomly a resource from the list of resources, [Implementation](https://github.com/radical-project/campaign_manager/blob/devel/src/radical/cm/planner/random_planner.py#L40). Supported distributions:
+    - Uniform
